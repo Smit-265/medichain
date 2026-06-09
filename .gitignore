@@ -1,0 +1,14 @@
+# secrets
+.env
+
+# python
+venv311/
+__pycache__/
+*.pyc
+
+# local data
+data/
+metadata/
+
+# os
+.DS_Store

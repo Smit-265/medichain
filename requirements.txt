@@ -1,0 +1,9 @@
+streamlit
+langchain
+langgraph
+python-dotenv
+requests
+langchain-together
+streamlit-js-eval
+eth-account
+web3
